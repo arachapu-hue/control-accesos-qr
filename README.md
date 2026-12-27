@@ -1,6 +1,6 @@
 # control-accesos-qr/
-index.html 
-admin.html 
-scanner.html
-style.css
-app.js
+    index.html 
+    admin.html 
+    scanner.html
+    style.css
+    app.js
